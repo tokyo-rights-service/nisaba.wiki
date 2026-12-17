@@ -49,4 +49,4 @@ For more examples, use the **Download raw file** button on [bakery.tsv](https://
 - [Troubleshoot common issues](https://github.com/tokyo-rights-service/nisaba/wiki/FAQ)
 - [Build the editor and run tests](https://github.com/tokyo-rights-service/nisaba/wiki/Build-and-test)
 
-[Product site](https://nisaba-4v3.pages.dev/en) · [Source repository](https://github.com/tokyo-rights-service/nisaba) · [Releases](https://github.com/tokyo-rights-service/nisaba/releases)
+[Product site](https://nisaba.rights.tokyo/en) · [Source repository](https://github.com/tokyo-rights-service/nisaba) · [Releases](https://github.com/tokyo-rights-service/nisaba/releases)
