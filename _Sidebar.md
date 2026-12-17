@@ -14,4 +14,4 @@
 - [FAQ](https://github.com/tokyo-rights-service/nisaba/wiki/FAQ)
 - [Build and test](https://github.com/tokyo-rights-service/nisaba/wiki/Build-and-test)
 
-[Product site](https://nisaba.rights.tokyo/en) · [Source](https://github.com/tokyo-rights-service/nisaba) · [Releases](https://github.com/tokyo-rights-service/nisaba/releases)
+[Product site](https://nisaba-4v3.pages.dev/en) · [Source](https://github.com/tokyo-rights-service/nisaba) · [Releases](https://github.com/tokyo-rights-service/nisaba/releases)
