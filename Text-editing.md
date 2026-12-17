@@ -1,6 +1,6 @@
 # Edit text and check byte counts
 
-Press **Ctrl+G** to jump to a physical line in a regular document. **Ctrl+Z** undoes an edit and **Ctrl+Shift+Z** redoes it. For scrolling through a large file or working with partial lines, see [Large files](https://github.com/tokyo-rights-service/nisaba/wiki/Large-files).
+Press **Ctrl+G** to jump to a physical line. In [large files](https://github.com/tokyo-rights-service/nisaba/wiki/Large-files#go-to-a-line), choose any line in the text loaded so far. **Ctrl+Z** undoes an edit and **Ctrl+Shift+Z** redoes it. For scrolling through a large file or working with partial lines, see [Large files](https://github.com/tokyo-rights-service/nisaba/wiki/Large-files).
 
 ## Read the margin and footer
 
