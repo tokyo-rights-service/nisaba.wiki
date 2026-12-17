@@ -1,8 +1,12 @@
 # nisaba user guide
 
-nisaba edits local text files and shows structured views of CSV, TSV, Markdown and JSON. This guide covers [Windows preview 0.1.0-preview.1](https://github.com/tokyo-rights-service/nisaba/releases/tag/v0.1.0-preview.1). Start with [installation and checksum verification](https://github.com/tokyo-rights-service/nisaba/wiki/Installation).
+nisaba edits local text files and shows structured views of CSV, TSV, Markdown and JSON. This guide covers [Windows preview 0.1.0-preview.2](https://github.com/tokyo-rights-service/nisaba/releases/tag/v0.1.0-preview.2). Start with [installation and checksum verification](https://github.com/tokyo-rights-service/nisaba/wiki/Installation).
 
 **Use copies of trusted, non-sensitive files.** The editor can overwrite files. [Recovery](https://github.com/tokyo-rights-service/nisaba/wiki/Recovery) can store unsaved text and paths locally in plain text. The preview uses unsigned installers and manual updates.
+
+## New in preview 2
+
+[Drag a divider](https://github.com/tokyo-rights-service/nisaba/wiki/Files-and-windows#compare-and-edit-documents) to give more space to the folder sidebar, source or structured view. Click the **×** on any [tab](https://github.com/tokyo-rights-service/nisaba/wiki/Files-and-windows#folders-and-tabs) to close it. Wide [CSV and TSV tables](https://github.com/tokyo-rights-service/nisaba/wiki/CSV-and-TSV#choose-a-view) now have a horizontal scrollbar. These controls work in both the main window and separate windows.
 
 ## Read the Japanese interface
 
